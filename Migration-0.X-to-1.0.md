@@ -1,2 +1,2 @@
 ## Deprecated
-### Resizable's `set` function property
+### Resizable's `set` property on `resizeStart` event
