@@ -1,10 +1,11 @@
-## Deprecated
 ### Removed
-* Resizable's `set` property on `resizeStart` event.
-* Rotatable's `set` property on `rotateGroup` event.
+* `set` property is removed from Resizable's `resizeStart` event.
+* The before-related properties are removed from Draggable, Resizable, and Rotatable events.
 
 ### Changed
-* In Rotatable's `beforeRotate`, `rotate` events, `beforeRotate`, `rotate`, `absoluteRotate` is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
+* In Rotatable's `beforeRotate`, `rotate` events, `rotate`, `absoluteRotate` property names is changed to `rotation`, `absoluteRotation`.
+* In Rotatable's `rotateGroup` event,`set` property is renamed to `setGroupRotation`.
+* `defaultGroupRotate` property of the Rotatable is renamed to `defaultGroupRotation`.
 
 ### Added
 #### Before
