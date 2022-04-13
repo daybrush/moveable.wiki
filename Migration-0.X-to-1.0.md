@@ -4,7 +4,7 @@
 * Rotatable's `set` property on `rotateGroup` event.
 
 ### Changed
-* In Rotatable's `rotate` event, `beforeRotate`, `rotate`, `absoluteRotate` is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
+* In Rotatable's `beforeRotate`, `rotate` events, `beforeRotate`, `rotate`, `absoluteRotate` is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
 
 ### Added
 #### Before
