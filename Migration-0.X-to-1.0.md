@@ -2,10 +2,9 @@
 ### Removed
 * Resizable's `set` property on `resizeStart` event.
 * Rotatable's `set` property on `rotateGroup` event.
-* Remove all before-related properties from Draggable, Rotatable, Scalable, and Resizable events.
 
 ### Changed
-
+* In Resizable's `resize` event, `beforeRotate`, `rotate`, `absoluteRotate` is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
 
 ### Added
 #### Before
