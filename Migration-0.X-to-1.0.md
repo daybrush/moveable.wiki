@@ -3,7 +3,7 @@
 
 ### Changed
 #### Environments
-* Typescript users can use it from version 4.2 or later.
+* TypeScript users can use it from version 4.2 or later.
 
 #### Options, Methods, Events
 * In Rotatable's `beforeRotate`, `rotate` events, `rotate`, `absoluteRotate` property names is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
