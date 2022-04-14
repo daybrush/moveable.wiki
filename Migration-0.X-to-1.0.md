@@ -2,6 +2,10 @@
 * `set` property is removed from Resizable's `resizeStart` event.
 
 ### Changed
+#### Environments
+* Typescript users can use it from version 4.2 or later.
+
+#### Options, Methods, Events
 * In Rotatable's `beforeRotate`, `rotate` events, `rotate`, `absoluteRotate` property names is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
 * In Rotatable's `rotateGroup` event,`set` property is renamed to `setGroupRotation`.
 * `defaultGroupRotate` property of the Rotatable is renamed to `defaultGroupRotation`.
