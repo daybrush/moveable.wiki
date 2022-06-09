@@ -1,5 +1,6 @@
 ### Removed
 * `set` property is removed from Resizable's `resizeStart` event.
+* `MOVEABLE_PROPS_MAP`, `MOVEABLE_EVENTS_MAP`, `MOVEABLE_EVENTS_PROPS_MAP` constants.
 
 ### Changed
 #### Environments
