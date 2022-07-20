@@ -18,7 +18,6 @@
     target={target}
     draggable={true}
     scalable={true}
-    origin={true}
     onScaleStart={e => {
         e.set([2, 2]);
         e.dragStart && e.dragStart.set([10, 10]);
@@ -30,6 +29,13 @@
         // The order is unconditionally fixed. translate > rotate > scale only
         e.target.style.transform = `translate(${translate[0]}px, ${translate[1}px) scale(${scale[0]}, ${scale[1]})`;
     }}
+    onDragStart={e => {
+       e.set([10, 10]);
+    }}
+    onDrag={e => {
+        const translate = e.beforeTranslate;
+        e.target.style.transform = `translate(${translate[0]}px, ${translate[1}px)`;
+    }}
 ></Moveable>
 ```
 #### After
@@ -38,15 +44,22 @@
     target={target}
     draggable={true}
     scalable={true}
-    origin={true}
-    onScaleStart={e => {
-        e.setTransform("rotate(30deg) scale(2, 2) translate(10px, 10px)", 1); // scale(2, 2)
-        e.dragStart && e.dragStart.setTransformIndex(2); // translate(10px, 10px)
+    onDrag={e => {
+        e.target.style.transform = e.transform;
     }}
     onScale={e => {
-        // Use e.scale
-        // Use e.drag.translate
         e.target.style.transform = e.drag.transform;
+    }}
+></Moveable>
+```
+#### After All-in-one
+```tsx
+<Moveable
+    target={target}
+    draggable={true}
+    scalable={true}
+    onRender={e => {
+        e.target.style.transform = e.transform;
     }}
 ></Moveable>
 ```
