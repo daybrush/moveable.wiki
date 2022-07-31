@@ -11,6 +11,8 @@
 * In Rotatable's `beforeRotate`, `rotate` events, `rotate`, `absoluteRotate` property names is changed to `beforeRotation`, `rotation`, `absoluteRotation`.
 * In Rotatable's `rotateGroup` event,`set` property is renamed to `setGroupRotation`.
 * `defaultGroupRotate` property of the Rotatable is renamed to `defaultGroupRotation`.
+* `preventClickDefault` property is renamed to `preventClickEventOnDragStart`
+
 
 ### Added
 #### Before
